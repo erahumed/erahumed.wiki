@@ -116,8 +116,6 @@ detail below.
 |
 +--- data-raw/      Raw data and R scripts to generate the content of data/
 |
-+--- docs/          Documentation for developers, contains this guide
-|
 +--- inst/        * Additional files installed with the R package
 |
 +--- inst-raw/      Raw data and R scripts to generate the content of inst/

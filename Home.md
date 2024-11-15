@@ -1,30 +1,5 @@
 This Wiki documents the frameworks used for building the `{erahumed}` R package, and the design patterns and conventions adopted within this project.
 
-# How is code organized?
-
-The goal of this document is to provide an in-depth description of the 
-`{erahumed}` code base. Whether you need to modify the 
-package, or simply want to browse through its code (*e.g.* for a qualitative 
-check of the correctness of the various algorithms it implements), it is 
-fundamental that you understand the various elements that make up this software. 
-
-In order to avoid confusions, let me also clarify what this document is *not*: 
-
-* This is not a user documentation for `{erahumed}`. If you need help using 
-the package or simply the DSS dashboard, you should rather consult the official 
-documentation: including the package `README`, vignettes, and R documentation 
-page accessible through `?` from the R console.
-* This is not a scientific presentation of the various algorithms implemented 
-by the package, for which you should rather consult ...TODO #60.... The focus of the 
-present document is on the container, not on the content itself.
-* This is not a guide to R package or Shiny development. While I've struggled to
-make this documentation as self-contained as possible, I need to assume some 
-proficiency in these matters from the side of the reader. A few resources that
-could help: [R Packages](https://r-pkgs.org/) by Hadley Wickham and Jennifer 
-Bryan; the [Shiny Website](https://shiny.posit.co/), which has a lot of 
-introductory content; [ChatGPT](https://chatgpt.com/), which can be an extremely 
-helpful coding companion for R package development.
-
 ## Bird's eye view
 
 The diagram below provides a highly schematic view of the internal data 

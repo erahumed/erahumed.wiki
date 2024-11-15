@@ -1,0 +1,1 @@
+This Wiki documents the frameworks used for building the `{erahumed}` R package, and the design patterns and conventions adopted within this project.
